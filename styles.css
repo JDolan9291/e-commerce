@@ -8,10 +8,9 @@
 }
 
 body {
-max-width: 100vw;
-overflow-x: hidden;
+  max-width: 100vw;
+  overflow-x: hidden;
 }
-
 
 body {
   max-width: 100vw;
@@ -224,10 +223,6 @@ FEATURES
   background-color: rgba(115, 66, 214, 0.1);
 }
 
-#recent {
-  background-color: transparent;
-}
-
 .books {
   display: flex;
   flex-wrap: wrap;
@@ -241,7 +236,7 @@ FEATURES
 .book__img--wrapper {
   margin-bottom: 8px;
   border-radius: 4px;
-  overflow:hidden;
+  overflow: hidden;
   display: flex;
 }
 
@@ -252,15 +247,14 @@ FEATURES
 
 .book__ratings {
   margin-bottom: 8px;
-  color:#fabf2a;
+  color: #fabf2a;
 }
 
 .book__price--normal {
   text-decoration: line-through;
   padding-right: 6px;
-  color:#bfbfbf;
+  color: #bfbfbf;
 }
-
 
 /* 
 
@@ -268,7 +262,7 @@ Recent
 
 */
 
-.recent {
+#recent {
   padding-top: 8vw;
   background-color: #fff;
 }
