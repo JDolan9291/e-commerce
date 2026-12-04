@@ -109,15 +109,13 @@ li {
   list-style: none;
 }
 
-
 .btn__menu {
-background-color: transparent;
+  background-color: transparent;
   border: none;
   font-size: 24px;
   color: #7342d6;
   display: none;
 }
-
 
 .nav__link {
   margin-left: 16px;
@@ -173,7 +171,6 @@ nav__link:not(.nav__link--primary):hover {
   transition: width 300ms ease;
 }
 
-
 .menu__backdrop {
   position: absolute;
   background-color: #242424;
@@ -182,14 +179,21 @@ nav__link:not(.nav__link--primary):hover {
   display: flex;
   justify-content: center;
   align-items: center;
+  visibility: hidden;
+  opacity: 0;
+  transition: all 300ms ease;
+}
+
+.menu--open .menu__backdrop {
+  visibility: visible;
+  opacity: 1;
 }
 
 .menu__links {
-display: flex;
-flex-direction: column;
-align-items: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
-
 
 .menu__link {
   position: relative;
@@ -207,7 +211,6 @@ align-items: center;
   padding: 8px;
   color: white;
 }
-
 
 #landing {
   background-color: rgba(115, 66, 214, 0.1);
@@ -461,28 +464,37 @@ footer {
   width: 76%;
 }
 
-
-
 /* 
 
 MEDIA QUERIES
 
 */
 
-
-
-
 /*
 
 RESPONSIVENESS PHONES
 
 */
-@media(max-width: 550px) {
- .nav_links {
-  display: none;
+@media (max-width: 550px) {
+  .nav_links {
+    display: none;
+  }
+
+  .btn_menu {
+    display: block;
+  }
 }
 
-.btn_menu {
-  display: block;
+
+@media (max-width: 550px) {
+  .nav__links {
+    display: none;
+  }
+
+  .btn__menu {
+    display: block;
+  }
 }
-}
+
+
+
